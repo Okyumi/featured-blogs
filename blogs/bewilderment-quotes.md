@@ -1,0 +1,211 @@
+<p align="center">
+  <a href="../README.md">← Back to README</a>
+</p>
+
+---
+
+# Bewilderment Quotes
+
+**2024-11-11** · Originally published on [omoriyumi.com](https://omoriyumi.com/blog/2024/11/11/bewilderment-quotes/)
+
+---
+
+by Richard Power
+- Science is not about control. It is about cultivating a perpetual condition of wonder in the face of something that forever grows one step richer and subtler than our latest theory about it. It is about reverence, not mastery. —The Gold Bug Variations
+- Those who contemplate the beauty of the earth find reserves of strength that will endure as long as life lasts. — Rachel Carson
+- Therefore, for a similar reason, we must admit that the Earth, the sun, the moon, the ocean and all other things are not unique, but number in numbers beyond number
+- We said his mother’s old secular prayer out loud together and fell asleep under our galaxy’s four hundred billion stars.
+- The suggestions were plentiful, including syndromes linked to the billion pounds of toxins sprayed on the country’s food supply each year. His second pediatrician was keen to put Robin “on the spectrum.” I wanted to tell the man that everyone alive on this fluke little planet was on the spectrum. That’s what a spectrum is. I wanted to tell the man that life itself is a spectrum disorder, where each of us vibrated at some unique frequency in the continuous rainbow. Then I wanted to punch him. I suppose there’s a name for that, too.
+- Watching medicine fail my child, I developed a crackpot theory: Life is something we need to stop correcting. My boy was a pocket universe I could never hope to fathom. Every one of us is an experiment, and we don’t even know what the experiment is testing.
+- My wife would have known how to talk to the doctors. Nobody’s perfect, she liked to say. But, man, she was close.
+- How many stars did you say there are?
+- “multiply every grain of sand on Earth by the number of trees. One hundred octillion.” I made him say the word. Octillion.
+- “But your mother was looking through her binoculars like my find was the single most exotic life-form in the universe.”
+- That’s when you fell in love with her.
+- “That’s when I knew I wanted to spend as much time around her as I could. I told her so, later, when she was older. She laughed and said, No, silly. You just fell in love with your own discovery.”
+- I told him Dvau was almost perfect – the right place in the right kind of galaxy, with the right metalicity, the right density, and a solid crust.
+- Holy crow. How many things did Earth need?
+- “More than a planet deserves.”
+- Got it meteors!
+- But Dvau, like Earth, had large planets in a farther orbit shielding it from extreme bombardment.
+- Then what’s wrong? He seemed about to cry.
+- “No large moon. Nothing nearby to stabilize its spin.”
+- We lifted into near orbit and the world wobbled. We watched as the days changed chaotically and April turned to October in the course of a single afternoon.
+- We watched for millions of years. Microbes bumped up against their limits, like a float thumping a dock.
+- Forever?
+- “Until a solar flare burns away its atmosphere.”
+- Rising from the leaf duff in a bowl-shaped opening off the path was the most elaborate mushroom I’d ever seen: a lacy, white, conical skirt draped from a bright orange cap.
+- Robin gazed at his submerged arms and legs. He fought against the warping, twisting water. It’s like my hands are broken. My legs are all bent. I’m a monster!
+- Robin stared into the flames. In a robotic monotone that would have alarmed his pediatrician, he drolled, “The average star in the Milky Way is older than the sun by more than a billion years.”
+- We did nothing but watch the sparks, and we did that well. One last purple rib of sun lined the ridge.
+- I told him. It came from Buddhism, the Four Immeasurable. “There are four good things worth practicing: love, compassion, joy, and equanimity.”
+- Was mom a Buddhist?
+- I laughed, and he slugged my arm through two sleeping bags. “Your mother was her own religion. When I asked her once about these four, she said, ‘Sure. But equanimity is the only one you can’t fake.’”
+- …
+- “She once told me that no matter how much bad stuff she had to deal w/ during the day, if she said the word ‘forest’ to herself, things got better.”
+- “I write programs that try to take everything we know about all the systems of any kind of planet- the size, the density, the minerals, the proximity to its sun- and use those features to predict the chemistry of the planet’s atmosphere.”
+- Why?
+- “Because atmospheres are parts of living processes. The mixes of gases can tell us if the planet is alive.”
+- Like here?
+- “Exactly. My programs have even predicted the Earth’s atmosphere at different times in history.”
+- You can’t predict the past, Dad.
+- “You can if you don’t know it yet.”
+- So how do you tell what kind of gases a planet has from a hundred light-years away when you can’t even see the planet?
+- “Electrons in an atom can only be in certain energy states. Like they’re on the steps of a staircase. When light hits an atom, the electrons jump from one step to another, but only if they absorb the exact right amount of energy. Each kind of atom has its own unique staircase.”
+- Crazy stuff. He grinned at the trees above the tent.
+- “You think that’s crazy? Listen to this. When you look at the spectrum of light from a star, you can see these little black lines. Those are the missing colors- the specific amounts of energy that were absorbed by the atoms in the planet’s atmosphere as the light passed through. By looking at those lines, we can tell exactly what the atmosphere is made of.”
+- Little black lines. From electrons, a gazillion miles away. Who figured that out?
+- “We’re a very clever species, we humans.”
+- He didn’t reply. I figured he’d drifted asleep again – a good end to a fine day.
+- Dad. Dad! I figured it out. … what’s the name for rock-eaters, again?
+- …
+- “Lithotrophs.”
+- He smacked his forehead. Lithotrophs! Duh. So, say there’s a rocky planet full of lithotrophs, living deep underground. They wouldn’t even need an atmosphere. They could just live on the energy from the planet’s core. Would your program find them?
+- “Not yet.”
+- Dad, come on! Or maybe they live in liquid methane or whatever. They’re super-slow, almost frozen solid. And they only think one thought every hundred years. But they’re thinking! And they’re communicating with each other through radio waves or something.
+- “It’s a great idea, Robbie.”
+- And maybe there’s a water world, where these super-smart, super-fast bird-fish are zooming around, and they’re sending out messages in these incredible patterns of bubbles.
+- “But they’re sending too fast for us to understand.”
+- Exactly! We should try listening at different speeds.
+- One quadrillion neural connections lay on the inflatable camping pillow next to me: one synapse for every star in a thousand Milky Ways.
+- All life long I’ve believed that when a person dies, all the beauty and insight and hope – but also the simple joy – they’ve experienced goes with them. I don’t believe that anymore.
+- Every belief will be outgrown, in time. The first lesson of the universe is to never reason from only one example.
+- How on Earth did we ever discover this place?
+- And that’s where the story turned surreal. A lineage of slow, weak, naked, awkward creatures on a fringe planet somehow figured out that light was everything, and then used that light to see clear across the dark.
+- When I was thirteen, Dad made us kids scrub up and sit behind him in court as he was sentenced for blocking the construction of a coal plant. He told the judge that he wasn’t a criminal; he was a scout for a species that hadn’t arrived yet.
+- There were creatures that retooled themselves into something unrecognizable halfway through their lives. How could we possibly expect to understand them?
+- The harsh Shara and fertile Amazon, mirror-like ice sheets and changing temperate forests: all appeared on a world with only one species of large-brained primate. Imagine a world with two. Or ten.
+- A decade later, I see the truth, every morning I wake up. If Aly and I had been in charge, the lucky world would have been a lot less lucky.
+- She said how ninety-eight percent by weight of animals left on Earth were either Homo sapiens or the things we ate. The wild was gone. We were living in a managed estate, and we weren’t even good at managing it.
+- Much of existence presents itself in one of three flavors: none, one, or infinite. One-offs were everything we had.
+- I made hot planets with massive wet atmospheres where life lived in the plumes of aerosol geysers. I made cold, dark planets where life lived on the heat of tidal friction.
+- And all my simulated atmospheres waited for the day when the long-gestated, long-delayed space-borne eyes of my species would finally see them.
+- Teaching is like photosynthesis: making food from air and light. It tilts the prospects for life a little more toward the sun.
+- The alignment of favorable circumstances for the emergence of self-assembling molecules seemed astronomical. And yet, there we were.
+- “Here on Earth, it was archaea and bacteria and nothing but archaea and bacteria for two billion years. Then one day, a couple of them got stuck together. They didn’t even like each other. But they found they could do things together that neither could do alone.”
+- I told her, “You don’t love me. You love my microbiome.”
+- When she laughed, I thought: I’ll just stay here in these parts for a bit. Until I die, or so. I told her that, too.
+- Her eyes crinkled in love. So we’re the scaffolding, is that it? And they’re the building?
+- “Without that bizarre collaboration, there’d be no complex cells, no multicellular creatures, nothing but a thin green slime on a few damp rocks. We owe everything to a couple of microbes that couldn’t get away from each other.”
+- The previous two times she called me in, she’d tried empathy and posture-mirroring. This time she was just herself.
+- Life germinated in the strip of twilight between permanent noon and midnight. In that band between ice and steam, a simple chemistry learned how to copy itself.
+- Life pushed deeper into both halves of the wind-whipped landscape. Tendrils of habitability seeped into the dark, fueled by the heat of the planet’s core.
+- Intelligence arose twice. Each kind solved its own impossible climate. But the minds of day failed to see the minds of night, and vice versa.
+- He quit the billy-goat butting and turned serious. I pretended I was drawing it. No. Wait. Like it was all just a game. But he saw right through me.
+- In such steadiness, there was no great call to adjust or improvise or second-guess or model much of anything.
+- He thought about that. Trouble is what creates intelligence?
+- I said yes. Crisis and change and upheaval.
+- His voice turned sad and wondrous. Then we’ll never find anyone smarter than us.
+- Marty Currier tipped his head to one side. “Plasticity has been documented at every stage of life. From the moment of conception to the moment of death, the brain is constantly re-wiring itself. It’s the most adaptive thing in the universe.”
+- One night, I made a planet for him where the several species of intelligent life traded bits of temperature-sensitive genetic code like kids trading baseball cards.
+- The world is an experiment in inventing validity, and conviction is its only proof.
+- The first time tedia died, a comet tore off a third of the planet and turned it into a moon. Nothing survived on the surface.
+- After tens of millions of years, the atmosphere came back, water flowed again, and life sparked a second time.
+- Patches of life survived in the deepest oceans, so this time it was faster coming back. Ingenious forms that could live on the energy of the dying world.
+- The problem was that the planet lay too near the galactic center, packed in too closely to the calamities of a crowded neighborhood.
+- This, too, happened again and again.
+- But let’s go see, my son said. Let’s just have a look.
+- By the time we arrived, the planet had died and resurrected itself a thousand and one times. Its surface was a graveyard of civilizations that never knew each other.
+- We discovered creatures high up in Tedia’s jagged young mountains. They were tubular and branchy and looked like glass-blown trees.
+- They probed my son. I could feel their thoughts go into him. You want to know if you should warn us.
+- My frightened son nodded.
+- You want us to be ready. But you don’t want to cause us pain.
+- My son nodded again. He was crying.
+- Don’t worry, the doomed tubular creatures told us. There are two kind of ‘endless.’ Ours is the better one.
+- Earth has two kinds of people, those who could do the math and follow the science, and those who were afraid of what the math and science were telling them.
+- I have a GREAT Idea, Robbie said. Dr. Currier’s lab could take a dog. A really good dog. But it couldn’t be just any dog. It would have to be a dog that was really, really happy.
+- “Take a dog and do what, Robbie?” His thoughts these days often grew richer than he could say.
+- Take him and scan him. Scan his brain while he was really excited. Then people could train on his patterns. They could learn what it felt like to be that happy.
+- Robbie was right: we needed universal mandatory courses of neural feedback training, like passing the bar or getting a driver’s license.
+- I felt like a superstitious hunter-gatherer in a magic cargo cult. Instead, I said, “To tell you the truth, I’m not sure what I’m seeing.”
+- “Ecstasy? Not Aly?”
+- A spark passed between Martin and me. I read it without any feedback training at all. The man’s eyes were full of a terrible, hopeless envy.
+- I had an awful thought: Maybe the last few months of neural feedback were hurting Robbie. In the face of a dying world, maybe happiness was a kind of brain damage.
+- Of course Robin was auto-suggesting. I was auto-suggesting. The changes might be entirely imagined. But they were the only things keeping us alive.
+- I don’t know where to start. Like, more than half our migrating birds use the river, but they can’t see the river anymore. They’re flying over a landscape of lights and glass, trying to find a world that doesn’t exist.
+- I told him about the planet Mios, how it had flourished for a billion years before we came along. They had reached a level of stability that we couldn’t even imagine.
+- For how long? My son asked.
+- I shrugged. “There was nothing to stop them.”
+- Were they scouting out places to invade or something?
+- “Maybe.”
+- And they kept dividing? There must have been a million of them!
+- “Yes,” I told him. “Then two million. Then four.”
+- Holy crow! They’d be all over the place!
+- “Space is big,” I said.
+- Did the ship report back to Mios?
+- “Yes, even though the messages took longer and longer to arrive. And the ships went on reporting, even after the planet was gone.”
+- What happened to Mios?
+- “The ships never learned.”
+- They kept going, even though Mios was gone?
+- “They were programmed to.”
+- This gave my son pause. That’s pretty sad. He sat up in bed and pushed at the air with his hand. But what did they see?
+- “They saw hydrogen planets and oxygen planets, neon and nitrogen planets, water worlds, silicate, iron, and gold. They saw the whole range of what a planet could be.”
+- That’s a lot, my son said. Maybe that’s enough. Even if Mios was gone.
+- “They split and they copied and they spread through galaxy as if they still had a reason to. One of them even made it here.”
+- Just say it, Dad. Earth?
+- “The craft landed on a level plain in the middle of wild, waving, towering structures more complex than anything the ship’s crew had ever seen.”
+- Wait. Plants? Flowers. You mean the ships are tiny?
+- I didn’t deny it. He seemed equal parts skeptical and fascinated.
+- Then what?
+- “The ship’s crew studied the gigantic waving green and red and yellow flowers for a long time. But they couldn’t find any signs of technology. No machines. No signals. No cities. So they reported back that the planet was uninhabited.”
+- My son held his hand up to stop the story. It would kill them, dad, when they figured it out. They would see that they were the only things in the universe that weren’t alive.
+- His words gave me gooseflesh. It wasn’t the ending that I imagined. “Why do you say that?” I asked.
+- Because they would see. The flowers were going somewhere, and the ships weren’t.
+- He was simply toying with things and enjoying the unfolding.
+- Life assembles itself on accumulating mistakes.
+- Everybody’s inside everyone.
+- On a bench under the trees, Dee Ramey holds one of his note books in her lap, turning pages. He’s empty now, she says. Everything he was is in here.
+- But while Currier told me not to worry, mass cascades of error-correcting bits surged in waves of electronic panic through the lab’s servers.
+- Currier frowned but nodded. Something in me appalled him, and for good reason. I felt as if I were watching a man try to put a forest back into a seed.
+- “We’ve barely glimpsed the potential of these techniques. Only the future will reveal their full power- or their full danger.”
+- On Nithar, We were almost blind. Of our ten major senses, sight was the weakest. But we didn’t need it. We lived in a world of sound and touch and chemical nuances that you couldn’t even imagine.
+- Our agriculture, literature, music, sports, and visual arts rivaled those on Earth. But our great interest was in the world above our heads.
+- Cool, my son said. I’m going to explore.
+- I told him not to go too far from the surface, especially the vents. But he was young, and the young always think they’re immortal.
+- He came back from a too-brief adventure upward. He was crushed. There’s nothing up there but heaven. And heaven is empty.
+- He wanted to know what was above the sky. I didn’t laugh at him, but I was no help. He asked around, but nobody knew. It was just more of the same, for ever and ever.
+- I didn’t try to talk him out of it. I figured he could toy at the projector for a few million macro-seconds and then move on to something else.
+- He used the sharp tip of long, straight, heated nautiloid shell. The work was grindingly dull. It took him a thousand years to drill a single hole.
+- Tens of thousands of lifetimes in, he struck air. And in one great rush of understanding, a revolutionary thought occurred to him: We are living inside a ball.
+- I felt us traveling on a small craft, piloting through the capital city of the reigning global superpower, and yet we were completely alone.
+- How many of them were just laughing at me?
+- The room hummed at half a dozen different frequencies. Every reply seemed gutless. I took too long, and the moderator moved on.
+- He thought about this. He weighted what it meant to become a public commodity. His face soured.
+- “Robbie. I am so sorry. I made a big mistake.”
+- But against the light from the window, I saw him shake his head. No, Dad. It’s all good. Don’t worry. You were just trying to save the world.
+- He made it in the pool of light, twisting his cupped hand back and forth on the stalk of his broomstick. He was trying to find the exact frequency of the universe.
+- You know how people sometimes worry: Is that person mad at me? Well, if anyone’s ever wondering, I’m not. I’m just busy being everything.
+- Spring will keep coming back, whatever happens. Right, dad?
+- There were strong arguments either way. The Earth had been everything from hell to snowball. Mars had been a garden, once.
+- I laid it out for him, as clearly as I could. If the universe were steady and eternal, if it had been here forever, then everything that could happen had already happened.
+- There was a planet that couldn’t figure out where everyone was. It died of loneliness. That happens all the time.
+- I’m not sure why he’s helping me. It’s more than pity. Like lots of scientists, he’s a sucker for real-time data.
+- – Light travels at three hundred thousand kilometers a second. It takes ninety-three billion years for light to cross the observable universe. We are looking at things that no longer exist, and we are being seen by things that haven’t been born yet.
+- We rise together into orbit high above the place we’ve been visiting. The thought occurs to him, and he says it out loud: We’re the ones who are haunting them.
+- Oh, this planet was a good one. And we, too, were good, as good as the burn of the sun and the rain that follows. We were a brief, bright flash in the dark.
+
+
+---
+
+<p align="center">
+  <a href="../README.md">← Back to README</a>
+</p>
+
+---
+
+## Other Featured Blogs
+
+- [Why Time Don't Exist](why-time-dont-exist.md)
+- [A Leap of Faith in the Complexity of Life: Mitochondria | Pantheon](complexity-leap-of-life-mitochondria-pantheon.md)
+- [On "Intelligence without Representation"](on-intelligence-without-representation.md)
+- [Can Deep Learning Replace the Traditional Laws of Physics?](can-deep-learning-replace-the-traditional-laws-of-physics.md)
+- [We Are Analogy Machines | Intelligence versus Knowledge | Klara and the Sun](we-are-analogy-machines.md)
+- ["In Mathematics, the Art of Asking Questions Is More Valuable Than Solving Problems"](in-mathematics-the-art-of-asking-questions.md)
+- [Leave the Door to the Unknown Ajar](leave-the-door-to-the-unknown-ajar.md)
+- [Where Is an Airplane's Fuel Stored? | Crash Course on Airbus A380](where-is-an-airplanes-fuel-stored.md)
+- [MCTS in AlphaProof | Is RL a Viable Path Towards AGI?](mcts-in-alphaproof.md)
+- [Why We Cannot Hear Gravitational Fields?](why-we-cannot-hear-gravitational-fields.md)
+- [On OAK, How to Design Super-Intelligence | Is Our Universe a Simulated One?](on-oak-how-to-design-super-intelligence.md)
+- [Life Save Point [ver. 25.09.21]](life-save-point.md)
+- [Life in Three Dimensions | Non-linear Brain | Ting Irie](life-in-three-dimensions.md)
+- [Why Does the Cycle of Life Demand Dominion Over Cells and Sentience?](why-does-the-cycle-of-life-demand-dominion.md)
